@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spoonful  Restaurant Discovery & Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#">Spoonful</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#offers">Offers</a></li>
+      </ul>
+    </nav>
+    <a class="btn cart" href="#">Cart (0)</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Hungry? Find what's cooking near you.</h1>
+    <form class="search" role="search" onsubmit="return false">
+      <input type="search" placeholder="Search restaurants or dishes" aria-label="Search">
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </section>
+
+  <section id="categories" class="section">
+    <h2>Food categories</h2>
+    <ul class="chips">
+      <li>Biryani</li><li>Pizza</li><li>Burgers</li><li>South Indian</li>
+      <li>Chinese</li><li>Desserts</li><li>Healthy</li><li>Beverages</li>
+    </ul>
+  </section>
+
+  <section id="restaurants" class="section">
+    <h2>Restaurants near you</h2>
+    <div class="grid">
+      <article class="card"><div class="card-img" style="--c:#e76f51">🍛</div><div class="card-body"><h3>Paradise Biryani</h3><p class="meta">Biryani · Mughlai</p><p class="info"><span>★ 4.5</span><span>30 min</span><span>₹₹</span></p><a class="btn small" href="#menu">View menu</a></div></article>
+      <article class="card"><div class="card-img" style="--c:#f4a261">🍕</div><div class="card-body"><h3>Crust & Co.</h3><p class="meta">Pizza · Italian</p><p class="info"><span>★ 4.3</span><span>25 min</span><span>₹₹</span></p><a class="btn small" href="#menu">View menu</a></div></article>
+      <article class="card"><div class="card-img" style="--c:#2a9d8f">🥞</div><div class="card-body"><h3>Dosa Corner</h3><p class="meta">South Indian</p><p class="info"><span>★ 4.6</span><span>20 min</span><span>₹</span></p><a class="btn small" href="#menu">View menu</a></div></article>
+      <article class="card"><div class="card-img" style="--c:#e9c46a">🍔</div><div class="card-body"><h3>Burger Barn</h3><p class="meta">Burgers · Fast food</p><p class="info"><span>★ 4.1</span><span>28 min</span><span>₹₹</span></p><a class="btn small" href="#menu">View menu</a></div></article>
+      <article class="card"><div class="card-img" style="--c:#c1121f">🥡</div><div class="card-body"><h3>Wok Street</h3><p class="meta">Chinese · Noodles</p><p class="info"><span>★ 4.2</span><span>35 min</span><span>₹₹</span></p><a class="btn small" href="#menu">View menu</a></div></article>
+      <article class="card"><div class="card-img" style="--c:#6a994e">🥗</div><div class="card-body"><h3>Green Bowl</h3><p class="meta">Healthy · Salads</p><p class="info"><span>★ 4.4</span><span>22 min</span><span>₹₹₹</span></p><a class="btn small" href="#menu">View menu</a></div></article>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Popular menu items</h2>
+    <div class="menu-wrap">
+      <ul class="menu">
+        <li class="dish"><span class="dish-name">Chicken Dum Biryani</span><span class="dish-desc">Slow-cooked basmati with spices</span><span class="price">₹320</span></li>
+        <li class="dish"><span class="dish-name">Margherita Pizza</span><span class="dish-desc">Tomato, mozzarella, basil</span><span class="price">₹249</span></li>
+        <li class="dish"><span class="dish-name">Masala Dosa</span><span class="dish-desc">Crisp crepe, potato filling</span><span class="price">₹90</span></li>
+        <li class="dish"><span class="dish-name">Veg Hakka Noodles</span><span class="dish-desc">Wok-tossed with vegetables</span><span class="price">₹160</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 Spoonful. Built with CSS Grid & Flexbox.</p>
+</footer>
+
+</body>
+</html>
